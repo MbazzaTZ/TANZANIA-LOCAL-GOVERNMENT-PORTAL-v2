@@ -1,0 +1,101 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🌍 Global UI Theme — Tanzania E-Serikali ya Mtaa */
+body {
+  @apply bg-gradient-to-br from-[#002b36] via-[#003a42] to-[#004b3a] text-white font-sans min-h-screen;
+  font-family: "Poppins", "Segoe UI", "Roboto", "Helvetica Neue", Arial, sans-serif;
+}
+
+/* 🇹🇿 Glass Effect Cards */
+.glass {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 1rem;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* 🟡 Government Gold Accent */
+.text-gold {
+  color: #ffd700;
+}
+.bg-gold {
+  background-color: #ffd700;
+}
+
+/* 💡 Hover Glow */
+.glass:hover {
+  box-shadow: 0 0 12px rgba(255, 215, 0, 0.2);
+}
+
+/* ⚙️ Status Color Codes */
+.text-paid {
+  color: #22c55e; /* Green */
+}
+.text-unpaid {
+  color: #facc15; /* Yellow */
+}
+.text-pending {
+  color: #fbbf24; /* Amber */
+}
+.text-rejected {
+  color: #ef4444; /* Red */
+}
+.text-office {
+  color: #60a5fa; /* Blue */
+}
+.text-escalated {
+  color: #2dd4bf; /* Cyan */
+}
+
+/* 🧾 Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th {
+  @apply text-left font-semibold text-gray-300;
+}
+td {
+  @apply text-sm text-gray-200 py-2 px-3;
+}
+tr:nth-child(even) {
+  background-color: rgba(255, 255, 255, 0.03);
+}
+
+/* ✨ Buttons */
+button {
+  transition: all 0.2s ease-in-out;
+}
+button:hover {
+  transform: scale(1.03);
+}
+
+/* 📱 Responsive Helpers */
+@media (max-width: 640px) {
+  h1 {
+    font-size: 1.25rem;
+  }
+  table {
+    font-size: 0.75rem;
+  }
+  button {
+    font-size: 0.75rem;
+    padding: 0.25rem 0.5rem;
+  }
+}
+
+/* 🧾 Scrollbar Styling (Optional) */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.4);
+}
