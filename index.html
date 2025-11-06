@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="sw">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E-Serikali ya Mtaa</title>
+
+    <!-- ✅ Local Font (Offline + Fast + No 404) -->
+    <style>
+      @font-face {
+        font-family: "Poppins";
+        font-style: normal;
+        font-weight: 400;
+        src: url("/fonts/Poppins-Regular.ttf") format("truetype");
+        font-display: swap;
+      }
+
+      @font-face {
+        font-family: "Poppins";
+        font-style: normal;
+        font-weight: 600;
+        src: url("/fonts/Poppins-SemiBold.ttf") format("truetype");
+        font-display: swap;
+      }
+
+      @font-face {
+        font-family: "Poppins";
+        font-style: normal;
+        font-weight: 700;
+        src: url("/fonts/Poppins-Bold.ttf") format("truetype");
+        font-display: swap;
+      }
+
+      body {
+        font-family: "Poppins", "Segoe UI", "Roboto", "Helvetica Neue", Arial,
+          sans-serif;
+        margin: 0;
+        padding: 0;
+        height: 100%;
+        background: linear-gradient(
+          to bottom right,
+          #002b36,
+          #003a42,
+          #004b3a
+        );
+        color: white;
+      }
+
+      .glass {
+        background: rgba(255, 255, 255, 0.08);
+        backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        border-radius: 1rem;
+      }
+    </style>
+
+    <!-- ✅ Favicon -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+
+    <!-- ✅ SEO & Branding Meta -->
+    <meta
+      name="description"
+      content="E-Serikali ya Mtaa – Mfumo wa Kidijitali unaowezesha wananchi kupata huduma zote za serikali za mitaa kwa kutumia NIDA pekee."
+    />
+    <meta name="theme-color" content="#006600" />
+
+    <!-- ✅ Open Graph (for social preview) -->
+    <meta property="og:title" content="E-Serikali ya Mtaa" />
+    <meta
+      property="og:description"
+      content="Mfumo wa kisasa wa huduma za serikali za mitaa. NIDA ndiyo kila kitu."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://eserikali.go.tz" />
+    <meta property="og:image" content="/favicon.ico" />
+  </head>
+
+  <body class="min-h-screen font-[Poppins,sans-serif]">
+    <!-- ✅ React App Mount Point -->
+    <div id="root"></div>
+
+    <!-- ✅ Entry Script -->
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
